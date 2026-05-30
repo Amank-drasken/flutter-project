@@ -118,3 +118,13 @@ Thumbs.db
 lib/*_delete.txt
 lib/*_old.dart
 lib/*_backup.dart
+
+# Documentation and build scripts
+APK_BUILD_GUIDE.md
+BUILD_COMMANDS.sh
+COMMANDS.md
+PROJECT_CHECKLIST.md
+QUICK_START.md
+RUN_COMMANDS.sh
+build.bat
+run.bat
