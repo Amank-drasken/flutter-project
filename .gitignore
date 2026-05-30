@@ -1,0 +1,120 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.flutter-plugins
+.pub-cache/
+.pub/
+/build/
+/coverage/
+pubspec.lock
+lib/*_delete.txt
+lib/*_old.dart
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Android/Java/Gradle related
+/android/local.properties
+/android/.gradle/
+/android/gradlew
+/android/gradlew.bat
+/android/gradle.properties
+
+# iOS/macOS generated files
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/ephemeral/
+**/ios/Flutter/.last_build_id
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+**/xcuserdata/
+**/xcworkspace/xcuserdata/
+.DS_Store
+*.xcworkspace
+
+# macOS
+/macos/Flutter/GeneratedPluginRegistrant.swift
+/macos/Flutter/GeneratedPluginRegistrant.m
+/macos/Flutter/.last_build_id
+
+# Linux build files
+/linux/build/
+/linux/flutter/generated_plugins.cmake
+/linux/flutter/generated_plugin_registrant.cc
+/linux/flutter/generated_plugin_registrant.h
+
+# Windows build files
+/windows/build/
+/windows/flutter/generated_plugins.cmake
+/windows/flutter/generated_plugin_registrant.cc
+/windows/flutter/generated_plugin_registrant.h
+
+# Web related
+/web/packages/
+
+# Generated files
+.dart_tool/
+.packages
+*.g.dart
+*.config.dart
+*.freezed.dart
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.~*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.vscode/*
+!.vscode/extensions.json
+.vscode/launch.json
+.vscode/settings.json
+.vscode/tasks.json
+
+# Project specific
+lib/*_delete.txt
+lib/*_old.dart
+lib/*_backup.dart
